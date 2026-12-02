@@ -1,0 +1,19 @@
+{
+  // Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "boomerang",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    // Request logs only; the page body (and therefore the code) is never logged.
+    "enabled": true
+  },
+  // Creates/points boomerang.hegi.dev at this Worker on deploy.
+  // The hegi.dev zone must be in the same Cloudflare account.
+  "routes": [
+    {
+      "pattern": "boomerang.hegi.dev",
+      "custom_domain": true
+    }
+  ]
+}

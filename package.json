@@ -1,0 +1,15 @@
+{
+  "name": "boomerang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Renders a code from the URL and copies it to the clipboard on tap.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}
